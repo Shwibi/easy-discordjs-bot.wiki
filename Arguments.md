@@ -31,23 +31,20 @@ So, in the above example, the `args` in the callback will be of the following st
 ## Mentioning Users
 
 You can also ask for user mentions in args. (v1.0.4-alpha^) \
-___Currently, this feature is in alpha phase and might not work properly. Beware.___ 
 
 To get a user mention, you can use the `@` keyword. So, when passing an argument, phrase it as "@whatever_value_here" \
 In the callback, it will return a GuildMember class instance of the user, so you can perform all your functions on it as needed.
 
 ## Mentioning Channels
 
-You can also ask for user mentions in args. (v1.0.4-alpha^) \
-___Currently, this feature is in alpha phase and might not work properly. Beware.___ 
+You can also ask for user mentions in args. (v1.2.0^) \
 
 To get a channel mention, you can use the `#` keyword. So, when passing an argument, phrase it as "@whatever_value_here" \
 In the callback, it will return a GuildChannel class instance of the channel, so you can perform all your functions on it as needed.
 
 ## Multiple users
 
-You can also ask for multiple mentions in args. (v1.0.4-alpha.2^) \
-___Currently, this feature is in alpha phase and might not work properly. Beware.___ 
+You can also ask for multiple mentions in args. (v1.2.0^) \
 
 Just include as many args as you want, and you can have any combination! For example:
 ```
