@@ -1,5 +1,5 @@
 ## Contents
-[Home](https://github.com/Shwibi/easy-discordjs-bot/wiki)
+[Home](https://github.com/Shwibi/easy-discordjs-bot/wiki) \
 [Arguments](https://github.com/Shwibi/easy-discordjs-bot/wiki/Arguments)
 
 ## Being worked on
