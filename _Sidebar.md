@@ -1,6 +1,7 @@
 ## Contents
 [Home](https://github.com/Shwibi/easy-discordjs-bot/wiki) \
-[Arguments](https://github.com/Shwibi/easy-discordjs-bot/wiki/Arguments)
+[Arguments](https://github.com/Shwibi/easy-discordjs-bot/wiki/Arguments) \
+[Plans](https://github.com/Shwibi/easy-discordjs-bot/wiki/Plans)
 
 ## Being worked on
 * User and channel mentions in args
