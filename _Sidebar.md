@@ -1,5 +1,6 @@
 ## Contents
-[Arguments](/Arguments)
+[Home](https://github.com/Shwibi/easy-discordjs-bot/wiki)
+[Arguments](https://github.com/Shwibi/easy-discordjs-bot/wiki/Arguments)
 
 ## Being worked on
 * User and channel mentions in args
