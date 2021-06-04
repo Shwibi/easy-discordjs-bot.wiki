@@ -1,4 +1,5 @@
-# Current works
+## Contents
+[Arguments](/Arguments)
 
 ## Being worked on
 * User and channel mentions in args
