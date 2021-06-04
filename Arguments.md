@@ -3,7 +3,7 @@ In the `Cmd` class, you can pass in some args (as an array of strings) which are
 
 ## Passing Arguments
 You can pass arguments in the command as follows:
-```
+```js
 const easyDjs = require("easy-discordjs-bot");
 function callback(message, args) {
 
@@ -21,7 +21,7 @@ easyDjs.Create(token, "?", [Command], (err) => {
 
 The args will be returned in the form of objects, with the keys being the values of args passed in. If you use common sense, you can see that args ***CANNOT*** have spaces. Neither can the command name. \
 So, in the above example, the `args` in the callback will be of the following structure:
-```
+```js
 {
   name: "value provided by user who used the command",
   type: "value provided by user who used the command"
@@ -47,7 +47,7 @@ In the callback, it will return a GuildChannel class instance of the channel, so
 You can also ask for multiple mentions in args. (v1.2.0^) \
 
 Just include as many args as you want, and you can have any combination! For example:
-```
+```js
 args = ["money", "@sender", "@receiver", "#logs", "@admin"]
 ```
 All of these args will be called back in that order. Well, not really. You will have to check for each one if it is correct because discord arranges the message mentions by the order of their ids. A fix for this will be added *soon*.
