@@ -4,10 +4,11 @@
 [Plans](https://github.com/Shwibi/easy-discordjs-bot/wiki/Plans)
 
 ## Being worked on
-* Adding option to make an argument optional
+* Adding welcome message
 
 ## On hold
 * Custom console
+* Adding option to make an argument optional
 
 ## Latest Version Update
 `v1.2.0` Released on 4th June 2021
