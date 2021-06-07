@@ -1,5 +1,5 @@
 # Arguments (args) in commands
-In the `Cmd` class, you can pass in some args (as an array of strings) which are required for using the command. Currently, they are all compulsory and any args you pass in will be treated as required. So when the command is called and the arg is not mentioned, the bot will not run further code. \
+In the `Cmd` class, you can pass in some args (as an array of strings) which are required for using the command. Currently, they are all compulsory and any args you pass in will be treated as required. So when the command is called and the arg is not mentioned, the bot will not run further code. 
 
 ## Passing Arguments
 You can pass arguments in the command as follows:
@@ -30,21 +30,21 @@ So, in the above example, the `args` in the callback will be of the following st
 
 ## Mentioning Users
 
-You can also ask for user mentions in args. (v1.0.4-alpha^) \
+You can also ask for user mentions in args. `(v1.0.4-alpha^)`
 
 To get a user mention, you can use the `@` keyword. So, when passing an argument, phrase it as "@whatever_value_here" \
 In the callback, it will return a GuildMember class instance of the user, so you can perform all your functions on it as needed.
 
 ## Mentioning Channels
 
-You can also ask for user mentions in args. (v1.2.0^) \
+You can also ask for user mentions in args. `(v1.2.0^)`
 
 To get a channel mention, you can use the `#` keyword. So, when passing an argument, phrase it as "@whatever_value_here" \
 In the callback, it will return a GuildChannel class instance of the channel, so you can perform all your functions on it as needed.
 
 ## Multiple users
 
-You can also ask for multiple mentions in args. (v1.2.0^) \
+You can also ask for multiple mentions in args. `(v1.2.0^)`
 
 Just include as many args as you want, and you can have any combination! For example:
 ```js
